@@ -10,8 +10,9 @@
     "dev": "next dev",
     "check": "node scripts/check.mjs",
     "typecheck": "next typegen && tsc --noEmit",
-    "build": "pnpm check && next build && node scripts/check.mjs --built",
-    "start": "next start"
+    "build": "pnpm check && next build",
+    "start": "next start",
+    "verify:build": "node scripts/check.mjs --built"
   },
   "dependencies": {
     "next": "16.4.6",

@@ -24,6 +24,7 @@ jobs:
       - run: corepack enable
       - run: pnpm install --frozen-lockfile
       - run: pnpm build
+      - run: pnpm run verify:build
       - name: Smoke test production pages, redirects and local images
         run: |
           pnpm start --hostname 127.0.0.1 --port 3100 &

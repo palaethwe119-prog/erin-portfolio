@@ -23,9 +23,10 @@ Open http://localhost:3000. Stop development with Ctrl+C before running a produc
     pnpm check
     pnpm typecheck
     pnpm build
+    pnpm run verify:build
     pnpm start
 
-The build checks image hashes before compiling. After compilation it checks the static page manifest and local links. The production server runs at http://localhost:3000 by default.
+The build checks image hashes before compiling. After local compilation, run `pnpm run verify:build` to check the static page manifest and local links. The production server runs at http://localhost:3000 by default.
 
 ## Architecture
 
