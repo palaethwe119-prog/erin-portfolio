@@ -1,0 +1,3073 @@
+{
+  "pages": {
+    "index": {
+      "name": "home",
+      "rows": [
+        {
+          "text": "RIN ,",
+          "y": 166
+        },
+        {
+          "text": "HELLO THERE . I AM",
+          "y": 169
+        },
+        {
+          "image": 113,
+          "y": 212
+        },
+        {
+          "image": 118,
+          "y": 236
+        },
+        {
+          "text": "A GRAPHIC DESIGNER",
+          "y": 265
+        },
+        {
+          "image": 139,
+          "crop": [
+            0.49102,
+            0.86384,
+            -0.00394,
+            0.12363,
+            1.63333
+          ],
+          "y": 277
+        },
+        {
+          "image": 141,
+          "y": 277
+        },
+        {
+          "image": 84,
+          "y": 340
+        },
+        {
+          "image": 29,
+          "y": 383
+        },
+        {
+          "text": "& MULTI MEDIA ARTIST",
+          "y": 598
+        },
+        {
+          "image": 24,
+          "y": 630
+        },
+        {
+          "image": 129,
+          "y": 693
+        },
+        {
+          "image": 68,
+          "y": 733
+        },
+        {
+          "image": 108,
+          "y": 741
+        },
+        {
+          "image": 10,
+          "y": 779
+        },
+        {
+          "image": 9,
+          "y": 874
+        },
+        {
+          "text": "YOU NEED AN ARTIST",
+          "y": 982
+        },
+        {
+          "text": "YOU NEED A DESIGNER",
+          "y": 985
+        }
+      ]
+    },
+    "lookbook": {
+      "name": "lookbook",
+      "rows": [
+        {
+          "text": "L",
+          "y": 322
+        },
+        {
+          "text": "OOK BOOK",
+          "y": 392
+        },
+        {
+          "text": "MEMORIES LANE IN CCD",
+          "y": 800
+        },
+        {
+          "image": 117,
+          "y": 915
+        },
+        {
+          "image": 51,
+          "y": 1053
+        },
+        {
+          "image": 7,
+          "y": 1856
+        },
+        {
+          "image": 61,
+          "y": 2000
+        },
+        {
+          "image": 54,
+          "y": 2748
+        },
+        {
+          "image": 13,
+          "crop": [
+            1,
+            0.66311,
+            -0.02381,
+            0.16757,
+            0.69737
+          ],
+          "y": 2889
+        },
+        {
+          "image": 43,
+          "y": 3731
+        },
+        {
+          "image": 110,
+          "crop": [
+            0.68247,
+            0.564,
+            0.20115,
+            0.42998,
+            0.78304
+          ],
+          "y": 3731
+        },
+        {
+          "text": "L",
+          "y": 4443
+        },
+        {
+          "text": "et’s",
+          "y": 4495
+        },
+        {
+          "text": "talk",
+          "y": 4495
+        },
+        {
+          "text": "FIRST NAME",
+          "y": 4540
+        },
+        {
+          "text": "I enjoy working with dedicated creatives from\rbusinesses that make the world beautiful.",
+          "y": 4560
+        },
+        {
+          "text": "EMAIL",
+          "y": 4627
+        },
+        {
+          "text": "We can do so much together. Let's talk.",
+          "y": 4634
+        },
+        {
+          "text": "If you want my email : \r\nIf you want  hear my voice : +66 972365713\r\nIf you want to be influenced: @erinnjxc\nIf you want to meet me in real life : I will be at one of Assumption University Cafes",
+          "y": 4673
+        },
+        {
+          "text": "PALAETHWE119@GMAIL.COM",
+          "y": 4673
+        },
+        {
+          "text": "TYPE YOUR MESSAGE HERE",
+          "y": 4691
+        },
+        {
+          "text": "SUBMIT",
+          "y": 4782
+        }
+      ]
+    },
+    "menu": {
+      "name": "MENU",
+      "rows": [
+        {
+          "text": "“I dream my painting and \nI paint my dream”",
+          "y": 345
+        },
+        {
+          "text": "Vincent Van Gogh",
+          "y": 493
+        },
+        {
+          "text": "LOOKBOOK",
+          "y": 696
+        }
+      ]
+    },
+    "about-me": {
+      "name": "ABOUT ME",
+      "rows": [
+        {
+          "text": "C",
+          "y": 445
+        },
+        {
+          "text": "reating\nmagic",
+          "y": 510
+        },
+        {
+          "text": "PALAE THWE | GRAPHIC DESIGN",
+          "y": 802
+        },
+        {
+          "text": "I am a Bangkok based Burmese Graphic Designer.I specialize in branding, album designs, poster designs, and packaging designs.\nI also have passion in children illustration and concert / event photography . I am always eager to explore new design techniques, skills, and styles.",
+          "y": 1014
+        },
+        {
+          "image": 103,
+          "y": 1502
+        }
+      ]
+    },
+    "graphic-design": {
+      "name": "graphic design",
+      "rows": [
+        {
+          "text": "CHECK OUT MY WORKS",
+          "y": 174
+        },
+        {
+          "image": 2,
+          "y": 283
+        },
+        {
+          "image": 83,
+          "y": 309
+        },
+        {
+          "text": "GRAPHIC DESIGN",
+          "y": 850
+        },
+        {
+          "text": "MOTION GRAPHIC",
+          "y": 850
+        },
+        {
+          "text": "GRAPHIC DESIGN",
+          "y": 1434
+        },
+        {
+          "image": 113,
+          "y": 1994
+        },
+        {
+          "image": 113,
+          "y": 2216
+        },
+        {
+          "image": 133,
+          "y": 2782
+        },
+        {
+          "image": 133,
+          "crop": [
+            0.16282,
+            0.26163,
+            0.49404,
+            0.72565,
+            0.88493
+          ],
+          "y": 3013
+        },
+        {
+          "image": 90,
+          "crop": [
+            1,
+            0.35576,
+            0,
+            0,
+            1.91076
+          ],
+          "y": 3597
+        },
+        {
+          "image": 85,
+          "y": 3828
+        },
+        {
+          "image": 12,
+          "y": 4415
+        },
+        {
+          "image": 12,
+          "y": 4589
+        },
+        {
+          "image": 27,
+          "crop": [
+            1,
+            0.44341,
+            0,
+            0.01583,
+            1.62
+          ],
+          "y": 5188
+        },
+        {
+          "image": 62,
+          "crop": [
+            0.63675,
+            0.47817,
+            0.20409,
+            0.4653,
+            0.93939
+          ],
+          "y": 5437
+        },
+        {
+          "text": "MOTION GRAPHIC",
+          "y": 6333
+        },
+        {
+          "image": 79,
+          "y": 6754
+        },
+        {
+          "image": 30,
+          "y": 6906
+        },
+        {
+          "image": 14,
+          "y": 7573
+        },
+        {
+          "image": 135,
+          "crop": [
+            0.72222,
+            1,
+            0.17361,
+            0,
+            0.96802
+          ],
+          "y": 7757
+        }
+      ]
+    },
+    "children-illustration": {
+      "name": "children illustration",
+      "rows": [
+        {
+          "text": "I",
+          "y": 401
+        },
+        {
+          "text": "LLUSTRATION",
+          "y": 486
+        },
+        {
+          "text": "PALAE THWE | GRAPHIC DESIGN",
+          "y": 907
+        },
+        {
+          "image": 139,
+          "crop": [
+            0.49561,
+            0.88567,
+            0.50439,
+            0.02718,
+            1.78297
+          ],
+          "y": 1038
+        },
+        {
+          "image": 139,
+          "crop": [
+            0.43872,
+            1.0601,
+            0.03515,
+            -0.04809,
+            1.11111
+          ],
+          "y": 1260
+        },
+        {
+          "image": 78,
+          "y": 1855
+        },
+        {
+          "image": 78,
+          "crop": [
+            0.59284,
+            0.99947,
+            0.00326,
+            -0.02694,
+            0.99051
+          ],
+          "y": 2099
+        },
+        {
+          "image": 19,
+          "y": 2758
+        },
+        {
+          "image": 19,
+          "y": 3012
+        }
+      ]
+    },
+    "photography": {
+      "name": "photography",
+      "rows": [
+        {
+          "text": "P",
+          "y": 423
+        },
+        {
+          "text": "HOTOGRAPHY",
+          "y": 494
+        },
+        {
+          "text": "PALAE THWE | GRAPHIC DESIGN",
+          "y": 907
+        },
+        {
+          "image": 84,
+          "crop": [
+            0.97536,
+            0.74604,
+            0.01232,
+            0.25396,
+            1.95532
+          ],
+          "y": 1095
+        },
+        {
+          "image": 36,
+          "crop": [
+            0.63028,
+            1,
+            0.33897,
+            0,
+            0.94357
+          ],
+          "y": 1321
+        },
+        {
+          "image": 15,
+          "crop": [
+            1,
+            0.37392,
+            0,
+            0.46199,
+            1.78378
+          ],
+          "y": 1856
+        },
+        {
+          "image": 144,
+          "y": 2107
+        },
+        {
+          "image": 49,
+          "y": 2707
+        },
+        {
+          "image": 39,
+          "y": 2909
+        }
+      ]
+    },
+    "multimedia": {
+      "name": "multimedia",
+      "rows": [
+        {
+          "text": "HAND CRAFTED , MIXED MEDIA , TRADITIONAL",
+          "y": 200
+        },
+        {
+          "text": "MIXED MEDIA PROJECTS",
+          "y": 212
+        },
+        {
+          "text": "LET’S START A  PROJECT TOGETHER",
+          "y": 452
+        },
+        {
+          "image": 10,
+          "y": 597
+        },
+        {
+          "image": 10,
+          "y": 597
+        },
+        {
+          "image": 24,
+          "crop": [
+            0.8525,
+            1,
+            0.10654,
+            0,
+            0.56522
+          ],
+          "y": 689
+        },
+        {
+          "image": 129,
+          "y": 704
+        },
+        {
+          "image": 108,
+          "y": 781
+        },
+        {
+          "image": 68,
+          "y": 781
+        },
+        {
+          "image": 9,
+          "y": 853
+        },
+        {
+          "text": "Does your creative project require traditional mix-media works?",
+          "y": 1364
+        },
+        {
+          "text": "CHECK OUT MY PREVIOUS WORK TO SEE IF I HAVE THE ONE YOU ARE LOOKING FOR",
+          "y": 1568
+        },
+        {
+          "text": "CHECK OUT MY WORKS",
+          "y": 2242
+        },
+        {
+          "image": 129,
+          "y": 2454
+        },
+        {
+          "image": 68,
+          "y": 2467
+        },
+        {
+          "text": "MIXED MEDIA PROJECTS",
+          "y": 3059
+        },
+        {
+          "text": "DRAWING AND PAINTING",
+          "y": 3059
+        },
+        {
+          "text": "MIXED MEDIA PROJECTS",
+          "y": 3488
+        },
+        {
+          "image": 129,
+          "y": 4064
+        },
+        {
+          "image": 122,
+          "y": 4244
+        },
+        {
+          "image": 82,
+          "y": 4889
+        },
+        {
+          "image": 132,
+          "y": 5141
+        },
+        {
+          "image": 9,
+          "y": 5724
+        },
+        {
+          "image": 63,
+          "y": 5939
+        },
+        {
+          "image": 41,
+          "crop": [
+            1.01101,
+            0.4489,
+            0.01439,
+            0.51835,
+            2.13002
+          ],
+          "y": 6536
+        },
+        {
+          "image": 105,
+          "crop": [
+            0.90193,
+            0.81934,
+            0.06215,
+            0.15063,
+            0.77834
+          ],
+          "y": 6728
+        },
+        {
+          "image": 4,
+          "y": 7382
+        },
+        {
+          "image": 24,
+          "crop": [
+            0.88525,
+            0.81105,
+            0.08525,
+            0.13236,
+            0.73632
+          ],
+          "y": 7569
+        },
+        {
+          "text": "DRAWING AND PAINTING",
+          "y": 8532
+        },
+        {
+          "image": 114,
+          "crop": [
+            1,
+            0.58072,
+            0,
+            0.15954,
+            2.37181
+          ],
+          "y": 9039
+        },
+        {
+          "image": 68,
+          "y": 9204
+        }
+      ]
+    },
+    "contact-me": {
+      "name": "contact me",
+      "rows": [
+        {
+          "text": "L",
+          "y": 198
+        },
+        {
+          "text": "et’s",
+          "y": 250
+        },
+        {
+          "text": "talk",
+          "y": 250
+        },
+        {
+          "text": "FIRST NAME",
+          "y": 295
+        },
+        {
+          "text": "I enjoy working with dedicated creatives from\rbusinesses that make the world beautiful.",
+          "y": 315
+        },
+        {
+          "text": "EMAIL",
+          "y": 382
+        },
+        {
+          "text": "We can do so much together. Let's talk.",
+          "y": 389
+        },
+        {
+          "text": "If you want my email : \r\nIf you want  hear my voice : +66 972365713\r\nIf you want to be influenced: @erinnjxc\nIf you want to meet me in real life : I will be at one of Assumption University Cafes",
+          "y": 428
+        },
+        {
+          "text": "PALAETHWE119@GMAIL.COM",
+          "y": 428
+        },
+        {
+          "text": "TYPE YOUR MESSAGE HERE",
+          "y": 446
+        },
+        {
+          "text": "SUBMIT",
+          "y": 537
+        }
+      ]
+    },
+    "design": {
+      "name": "design",
+      "rows": [
+        {
+          "text": "GRAPHIC DESIGNER , WEB-DESIGNER , BRAND DESIGNER",
+          "y": 240
+        },
+        {
+          "text": "IMPACTFUL BRANDING AND",
+          "y": 259
+        },
+        {
+          "text": "HIGH-END GRAPHIC DESIGN .",
+          "y": 353
+        },
+        {
+          "text": "LET’S START A  PROJECT TOGETHER",
+          "y": 500
+        },
+        {
+          "image": 19,
+          "y": 612
+        },
+        {
+          "image": 36,
+          "y": 707
+        },
+        {
+          "image": 113,
+          "y": 752
+        },
+        {
+          "image": 118,
+          "y": 752
+        },
+        {
+          "image": 78,
+          "crop": [
+            0.33729,
+            1.01285,
+            0.22684,
+            -0.01285,
+            0.57614
+          ],
+          "y": 811
+        },
+        {
+          "image": 15,
+          "y": 830
+        },
+        {
+          "image": 66,
+          "crop": [
+            0.90907,
+            1,
+            0.03819,
+            0,
+            0.64267
+          ],
+          "y": 874
+        },
+        {
+          "text": "You need a brand design .\nYou need a high-quality brand design .",
+          "y": 1485
+        },
+        {
+          "text": "This word will make the difference between a simple LOGO DESIGN and having a strong brand identity.",
+          "y": 1643
+        },
+        {
+          "text": "CHECK OUT MY WORKS",
+          "y": 2133
+        },
+        {
+          "image": 36,
+          "crop": [
+            0.45646,
+            1,
+            0.37521,
+            -0.02462,
+            0.66497
+          ],
+          "y": 2291
+        },
+        {
+          "image": 78,
+          "crop": [
+            0.41699,
+            1,
+            0.56274,
+            0,
+            0.66894
+          ],
+          "y": 2301
+        },
+        {
+          "image": 12,
+          "y": 2306
+        },
+        {
+          "text": "ILLUSTRATION",
+          "y": 2900
+        },
+        {
+          "text": "PHOTOGRAPHY",
+          "y": 2903
+        },
+        {
+          "text": "GRAPHIC DESIGN",
+          "y": 2903
+        },
+        {
+          "image": 113,
+          "y": 3161
+        },
+        {
+          "image": 12,
+          "y": 3392
+        },
+        {
+          "text": "g",
+          "y": 3677
+        },
+        {
+          "text": "RAPHIC DESIGN",
+          "y": 3750
+        },
+        {
+          "image": 84,
+          "y": 3987
+        },
+        {
+          "image": 144,
+          "y": 4253
+        },
+        {
+          "text": "p",
+          "y": 4526
+        },
+        {
+          "text": "hotography",
+          "y": 4605
+        },
+        {
+          "image": 139,
+          "crop": [
+            0.49561,
+            0.88567,
+            0.50439,
+            0.02718,
+            1.72662
+          ],
+          "y": 4752
+        },
+        {
+          "image": 78,
+          "crop": [
+            0.56006,
+            1.0163,
+            0.02869,
+            0,
+            0.9186
+          ],
+          "y": 5001
+        },
+        {
+          "text": "I",
+          "y": 5305
+        },
+        {
+          "text": "llustration",
+          "y": 5358
+        }
+      ]
+    },
+    "you-are-on-your-own-kid": {
+      "name": "YOU ARE ON YOUR OWN KID",
+      "rows": [
+        {
+          "text": "YOU ARE ON YOUR OWN , KID",
+          "y": 555
+        },
+        {
+          "text": "ANIMATION",
+          "y": 739
+        },
+        {
+          "text": "COLLAGE",
+          "y": 741
+        },
+        {
+          "text": "MIXED MEDIA",
+          "y": 741
+        },
+        {
+          "image": 122,
+          "y": 985
+        },
+        {
+          "text": "Objective : To assemble different forms, materials and sources creating a new whole\r\n\nDate : January 27 , 2023\n\nTechnique :  Mix media > cut and paste\n\nDimension :  Hand collage (25 x 25 cm)\n\nSpecification : Images used must come from magazines or newspapers only",
+          "y": 993
+        },
+        {
+          "image": 47,
+          "y": 2057
+        },
+        {
+          "text": "My first idea sketches are based on key phrases from the lyrics.",
+          "y": 2788
+        },
+        {
+          "image": 100,
+          "y": 2886
+        },
+        {
+          "image": 106,
+          "y": 2972
+        },
+        {
+          "text": "Developing idea #1, testing different collage techniques.",
+          "y": 3709
+        },
+        {
+          "image": 115,
+          "y": 3905
+        },
+        {
+          "text": "mock up of the collage and MIXED MEDIA ANIMATION",
+          "y": 5239
+        },
+        {
+          "text": "https://youtu.be/8-lcJsx1Qdk",
+          "y": 5294
+        },
+        {
+          "text": "PROJECT DESCRIPTION",
+          "y": 5544
+        },
+        {
+          "text": "\"You're on Your Own, Kid\" is a heartfelt Taylor Swift song that captures the essence of independence and self-discovery. It showcases her introspective lyrics and soulful vocals, empowering listeners to navigate life's challenges with resilience and determination.\n\nI want to showcase the feeling of growing up in a place full of strangers as an international student. There’s a rich sense of innocence and isolation at the start of the song which then jumps into maturity and understanding at the beat gets faster. It’s almost as if there’s a kaleidoscope of memories and age attached to the song as it progresses to the end. \n\nTherefore I want to demonstrate the feeling of having to perform and putting your best face through the red TV. Sometimes wanting to scream and shout because of all the feelings which came together with growing up , with the tears streaming on the face as eyes.  The string of connection flowing through the children and her mother shows that we all have to grow up at some point and It demonstrates the sheer brutality of life and learning.\n\nTaylor Swift - You're On Your Own, Kid\n\nI didn't choose this town\nI dream of getting out\nThere's just one who could make me stay\nAll my days\nFrom sprinkler splashes to fireplace ashes\nI waited ages to see you there\nI search the party of better bodies\nJust to learn that you never cared\nYou're on your own, kid\nYou always have been",
+          "y": 5829
+        }
+      ]
+    },
+    "blue-day-and-cute-charm": {
+      "name": "BLUE DAY AND CUTE CHARM",
+      "rows": [
+        {
+          "text": "BLUE DAYS AND CUTE CHARM",
+          "y": 584
+        },
+        {
+          "text": "DIGITAL ART",
+          "y": 745
+        },
+        {
+          "text": "PRINT MAKING",
+          "y": 747
+        },
+        {
+          "text": "MIXED MEDIA",
+          "y": 747
+        },
+        {
+          "text": "Objective :  To practice the basic methods of printmaking Date : August 4 , 2023 Technique : Silkscreen created with vector illustration in Adobe Illustrator and Emboss with deboss Dimension :Artwork: 21 x 29.5 cm centered on 27.5 x 37.5 white drawing paper – smooth, 200 grams Specification : 2 artworks (1 Silkscreen / 1 Emboss with deboss)",
+          "y": 998
+        },
+        {
+          "image": 132,
+          "crop": [
+            0.9146,
+            0.77497,
+            0.00023,
+            0.22503,
+            0.88619
+          ],
+          "y": 1718
+        },
+        {
+          "text": "BLUE DAYS - SILK SCREEN PRINTING",
+          "y": 2870
+        },
+        {
+          "image": 64,
+          "y": 2985
+        },
+        {
+          "text": "My first idea sketches are just trying to fit into the specific requirements.",
+          "y": 3039
+        },
+        {
+          "image": 98,
+          "crop": [
+            1,
+            0.43448,
+            0,
+            0.00039,
+            1.80357
+          ],
+          "y": 3569
+        },
+        {
+          "image": 98,
+          "crop": [
+            0.55463,
+            0.45588,
+            0,
+            0.54373,
+            0.95301
+          ],
+          "y": 3595
+        },
+        {
+          "text": "Developing idea #1, testing different compositions",
+          "y": 4188
+        },
+        {
+          "image": 112,
+          "y": 4275
+        },
+        {
+          "text": "FINAL VECTOR ILLUSTRATION OF THE PRINT",
+          "y": 5408
+        },
+        {
+          "text": "CUTE CHARM BY SKITTY",
+          "y": 5690
+        },
+        {
+          "image": 82,
+          "y": 5831
+        },
+        {
+          "text": "EMBOSS/DEBOSS PRINTING",
+          "y": 7007
+        },
+        {
+          "image": 142,
+          "y": 7145
+        },
+        {
+          "text": "My first idea sketches are just playing with traits of the character.",
+          "y": 7720
+        },
+        {
+          "image": 137,
+          "y": 7775
+        },
+        {
+          "text": "Developing idea #1, testing different compositions",
+          "y": 8765
+        },
+        {
+          "image": 109,
+          "y": 8963
+        },
+        {
+          "image": 111,
+          "crop": [
+            0.95446,
+            0.96703,
+            0.01331,
+            0.01555,
+            0.7339
+          ],
+          "y": 8998
+        },
+        {
+          "text": "FINAL VECTOR ILLUSTRATION AND TEMPLATE OF THE PRINT",
+          "y": 9730
+        },
+        {
+          "text": "PROJECT DESCRIPTION",
+          "y": 10463
+        },
+        {
+          "text": "The Blue Days\nSoftware Used: Adobe Illustrator\nCompositional Development of Scandinavian Folk Art with Pokemon theme. \nTechnique : Silkscreen printing\n\nCute Charm by Skitty\nSoftware Used: Adobe Illustrator\nCompositional Development of Scandinavian Folk Art with Pokemon theme. \nTechnique : Emboss and deboss printing",
+          "y": 10689
+        }
+      ]
+    },
+    "rebirth-of-phoenix": {
+      "name": "Rebirth of Phoenix",
+      "rows": [
+        {
+          "text": "Rebirth of Phoenix",
+          "y": 555
+        },
+        {
+          "text": "Planar construction",
+          "y": 741
+        },
+        {
+          "text": "MIXED MEDIA",
+          "y": 741
+        },
+        {
+          "text": "Color",
+          "y": 741
+        },
+        {
+          "text": "Objective : To assemble different forms, materials and sources creating a new whole\r\n\nDate : September 12 , 2023\n\nTechnique : Planar construction\n\nDimension :  12 x 12 inches\n\nSpecification : Harmony between the edges of planes and their axes = movement & direction in space",
+          "y": 976
+        },
+        {
+          "image": 33,
+          "y": 1693
+        },
+        {
+          "image": 75,
+          "y": 1693
+        },
+        {
+          "text": "FONT VIEW",
+          "y": 2575
+        },
+        {
+          "text": "BACK VIEW",
+          "y": 2585
+        },
+        {
+          "image": 9,
+          "y": 2927
+        },
+        {
+          "text": "LEFT VIEW",
+          "y": 4342
+        },
+        {
+          "image": 63,
+          "y": 4600
+        },
+        {
+          "text": "RIGHT VIEW",
+          "y": 6053
+        },
+        {
+          "image": 50,
+          "y": 6742
+        },
+        {
+          "text": "My first sketches.",
+          "y": 8140
+        },
+        {
+          "image": 73,
+          "y": 8285
+        },
+        {
+          "text": "Developing idea #1,I tried to simplified the shape as well as keep the momentum of the Phoenix",
+          "y": 9577
+        },
+        {
+          "text": "PROJECT DESCRIPTION",
+          "y": 9816
+        },
+        {
+          "text": "Envision transforming an animal into abstract shapes that capture its distinctive traits. Gain insight into three-dimensional structure by creating a sculptural representation using planar elements.\n\nI chose Phoenix because I was battling so many physical and mental illnesses at that period of my life. Symbolically , Phoenix has so much impact and meaning for me to express the feeling of being literally brought back from almost-dying experience . I want to show that life goes on and despite everything , we only have to get stronger and keep on living.",
+          "y": 9999
+        }
+      ]
+    },
+    "ziggy-stardust-spectra": {
+      "name": "ZIGGY STARDUST SPECTRA",
+      "rows": [
+        {
+          "text": "ZIGGY STARDUST SPECTRA",
+          "y": 555
+        },
+        {
+          "text": "CONCEPT SHOES",
+          "y": 741
+        },
+        {
+          "text": "COLLAGE",
+          "y": 741
+        },
+        {
+          "text": "MIXED MEDIA",
+          "y": 741
+        },
+        {
+          "text": "DAVID BOWIE",
+          "y": 741
+        },
+        {
+          "text": "Objective :  To integrate the aesthetics of form and practicalities of footwear functions while deciding on material usage \n\nDate : October 10 , 2023\n\nTechnique : Found objects, recycled materials à mixed media\n\nSpecification : Must demonstrate material transformation à materials may be manipulated, distorted, or altered in any manner",
+          "y": 1024
+        },
+        {
+          "text": "SHOES DISPLAY",
+          "y": 1739
+        },
+        {
+          "image": 41,
+          "y": 1926
+        },
+        {
+          "image": 108,
+          "crop": [
+            1,
+            0.84511,
+            0,
+            0.15489,
+            1.18182
+          ],
+          "y": 1926
+        },
+        {
+          "image": 28,
+          "crop": [
+            0.79028,
+            1,
+            0.20972,
+            0,
+            1.19259
+          ],
+          "y": 2522
+        },
+        {
+          "text": "Concept Development",
+          "y": 3172
+        },
+        {
+          "image": 22,
+          "y": 3416
+        },
+        {
+          "image": 121,
+          "y": 4400
+        },
+        {
+          "image": 20,
+          "y": 5354
+        },
+        {
+          "image": 126,
+          "crop": [
+            1,
+            0.6477,
+            0,
+            0.31999,
+            1.0924
+          ],
+          "y": 5454
+        },
+        {
+          "image": 131,
+          "y": 6214
+        },
+        {
+          "image": 97,
+          "y": 6303
+        },
+        {
+          "text": "FINAL POSTER AND SHOES DESIGN",
+          "y": 7605
+        },
+        {
+          "image": 8,
+          "y": 7791
+        },
+        {
+          "image": 88,
+          "y": 9317
+        },
+        {
+          "text": "PROJECT DESCRIPTION",
+          "y": 11570
+        },
+        {
+          "text": "Translate a concept into a tangible expression in the form of conceptual footwear. Incorporate the transformation of materials to craft a visually captivating and skillfully executed structure.\n\nThe \"Ziggy Stardust Spectra\" is a bold and glamorous shoe concept that pays homage to the iconic 70s glam rock scene and the legendary David Bowie, particularly his alter ego, Ziggy Stardust. This concept marries the extravagant and otherworldly aesthetics of glam rock with modern comfort and performance features to create a unique and eye-catching footwear experience .",
+          "y": 11784
+        }
+      ]
+    },
+    "notan-expansion-balance": {
+      "name": "Nōtan Expansion–Balance",
+      "rows": [
+        {
+          "text": "Nōtan Expansion–Balance",
+          "y": 555
+        },
+        {
+          "text": "BALANCE",
+          "y": 739
+        },
+        {
+          "text": "CUT AND PASTE",
+          "y": 741
+        },
+        {
+          "text": "MIXED MEDIA",
+          "y": 741
+        },
+        {
+          "text": "Objective : • To study and understand how symmetry effects visual weight and To demonstrate the principle of positive and negative space and its relationship with counter change artworks\n\nDate : August  29 , 2022\n\nTechnique : cut and paste > Black paper on white drawing paper\n\nDimension : 15 x 15 cm black square  and artwork centered (visual balance) on A3 paper\n\nSpecification : Japanese concept",
+          "y": 973
+        },
+        {
+          "image": 24,
+          "y": 1990
+        },
+        {
+          "image": 4,
+          "y": 1994
+        },
+        {
+          "text": "SYMMETRICAL BALANCE",
+          "y": 3021
+        },
+        {
+          "text": "ASYMMETRICAL BALANCE",
+          "y": 3024
+        },
+        {
+          "image": 81,
+          "y": 3102
+        },
+        {
+          "text": "FINAL VECTOR ILLUSTRATION AND TEMPLATE",
+          "y": 4899
+        },
+        {
+          "image": 74,
+          "y": 5066
+        },
+        {
+          "text": "FINAL VECTOR ILLUSTRATION AND TEMPLATE",
+          "y": 6932
+        },
+        {
+          "text": "PROJECT DESCRIPTION",
+          "y": 7507
+        },
+        {
+          "text": "I learned a lot about visual balance: Symmetry & Asymmetry and that I have to use specific glue to make the black paper stick to the  smooth drawing paper. \nThis one is memorable for me as I believe I understood and execute the concept well.",
+          "y": 7690
+        }
+      ]
+    },
+    "drawing-and-painting": {
+      "name": "drawing and painting",
+      "rows": [
+        {
+          "text": "DRAWING AND PAINTING",
+          "y": 555
+        },
+        {
+          "text": "PAINTING",
+          "y": 739
+        },
+        {
+          "text": "DRAWING",
+          "y": 741
+        },
+        {
+          "text": "MIXED MEDIA",
+          "y": 741
+        },
+        {
+          "text": "Objective : TRY OUT MEDIUM AND STICK TO THE ONE THAT I LIKE\n\nDate : 14 NOVEMBER 2022 - 23 MARCH 2023\n\nTechnique : Color pencils , EE pencils , Oil Pastels",
+          "y": 984
+        },
+        {
+          "image": 104,
+          "y": 1526
+        },
+        {
+          "image": 89,
+          "y": 1526
+        },
+        {
+          "image": 102,
+          "y": 2256
+        },
+        {
+          "image": 3,
+          "y": 3019
+        },
+        {
+          "text": "self portrait",
+          "y": 3152
+        },
+        {
+          "text": "Realistic pencil drawings and\nImpressionistic oil pastels paintings",
+          "y": 3870
+        },
+        {
+          "image": 68,
+          "y": 4090
+        },
+        {
+          "image": 125,
+          "y": 4090
+        },
+        {
+          "image": 86,
+          "y": 5263
+        },
+        {
+          "image": 46,
+          "y": 5263
+        },
+        {
+          "image": 114,
+          "crop": [
+            0.99743,
+            0.99935,
+            0,
+            0.00032,
+            1.43172
+          ],
+          "y": 6397
+        },
+        {
+          "text": "PROGRESS",
+          "y": 7410
+        },
+        {
+          "image": 17,
+          "crop": [
+            0.84935,
+            0.92922,
+            0.07792,
+            0.06948,
+            0.74088
+          ],
+          "y": 7630
+        },
+        {
+          "image": 40,
+          "y": 7630
+        },
+        {
+          "image": 56,
+          "crop": [
+            0.92131,
+            0.63148,
+            0.07859,
+            0.10749,
+            0.82129
+          ],
+          "y": 7630
+        },
+        {
+          "image": 91,
+          "y": 8151
+        },
+        {
+          "image": 145,
+          "y": 8151
+        },
+        {
+          "image": 127,
+          "y": 8156
+        }
+      ]
+    },
+    "product": {
+      "name": "PRODUCT",
+      "rows": [
+        {
+          "text": "PRODUCT PHOTOGRAPHY",
+          "y": 485
+        },
+        {
+          "text": "PRODUCT",
+          "y": 740
+        },
+        {
+          "text": "FOOD",
+          "y": 741
+        },
+        {
+          "text": "PHOTOGRAPHY",
+          "y": 741
+        },
+        {
+          "text": "Objective : to  highlight the object and captivate the interest of the target audience, encouraging the purchase as an advertisement .\n\nDate :  February 8 ,2023\n\nRole - Set Designer / Assistant Photographer",
+          "y": 949
+        },
+        {
+          "image": 128,
+          "y": 1460
+        },
+        {
+          "image": 60,
+          "y": 1460
+        },
+        {
+          "image": 72,
+          "y": 2072
+        },
+        {
+          "image": 11,
+          "y": 2415
+        },
+        {
+          "image": 42,
+          "y": 2415
+        },
+        {
+          "image": 138,
+          "y": 3004
+        },
+        {
+          "image": 99,
+          "y": 3828
+        },
+        {
+          "text": "FINAL RESULT",
+          "y": 4614
+        },
+        {
+          "image": 59,
+          "y": 4729
+        },
+        {
+          "image": 107,
+          "y": 4729
+        },
+        {
+          "text": "PROCESS BREAKDOWN",
+          "y": 5242
+        }
+      ]
+    },
+    "type-specimen": {
+      "name": "Type Specimen",
+      "rows": [
+        {
+          "text": "TYPE SPECIMEN POSTER",
+          "y": 555
+        },
+        {
+          "text": "TYPOGRAPHY",
+          "y": 740
+        },
+        {
+          "text": "POSTER",
+          "y": 741
+        },
+        {
+          "text": "GRAPHIC DESIGN",
+          "y": 741
+        },
+        {
+          "text": "Objective : Poster promoting my choice of typeface , CIGRA\n\nDate :  March 6 , 2023\n\nTechnique :  Adobe Illustrator , Adobe Photoshop\n\nDimension : A2\n\nSpecification : Experiment with Typography and Textures",
+          "y": 977
+        },
+        {
+          "image": 113,
+          "y": 1646
+        },
+        {
+          "text": "POSTER",
+          "y": 3504
+        },
+        {
+          "image": 113,
+          "crop": [
+            0.46215,
+            0.81031,
+            0.02079,
+            0.18969,
+            0.40268
+          ],
+          "y": 3829
+        },
+        {
+          "image": 113,
+          "crop": [
+            0.56877,
+            0.19106,
+            0.43123,
+            0.40447,
+            2.10561
+          ],
+          "y": 3829
+        },
+        {
+          "image": 113,
+          "crop": [
+            1,
+            0.31967,
+            0,
+            0.01079,
+            2.21479
+          ],
+          "y": 4201
+        },
+        {
+          "image": 113,
+          "crop": [
+            0.61103,
+            0.22697,
+            0.02079,
+            0.18969,
+            1.9023
+          ],
+          "y": 4556
+        },
+        {
+          "text": "DETAILS",
+          "y": 4950
+        }
+      ]
+    },
+    "pearl": {
+      "name": "Pearl",
+      "rows": [
+        {
+          "text": "PEARL",
+          "y": 555
+        },
+        {
+          "text": "BRANDING",
+          "y": 741
+        },
+        {
+          "text": "GRAPHIC DESIGN",
+          "y": 741
+        },
+        {
+          "text": "MOCK UP",
+          "y": 741
+        },
+        {
+          "text": "Objective : BRAND IDENTITY DESIGN PRACTICE\n ( Personal Work + School Assignment )\n\nDate : January 22 , 2024\n\nTechnique :  Adobe Illustrator , Adobe Photoshop",
+          "y": 977
+        },
+        {
+          "image": 6,
+          "y": 1418
+        },
+        {
+          "image": 21,
+          "y": 3439
+        }
+      ]
+    },
+    "university-tshirt": {
+      "name": "university tshirt",
+      "rows": [
+        {
+          "text": "UNIVERSITY T-SHIRT",
+          "y": 555
+        },
+        {
+          "text": "T-SHIRT",
+          "y": 739
+        },
+        {
+          "text": "BRANDING",
+          "y": 741
+        },
+        {
+          "text": "GRAPHIC DESIGN",
+          "y": 741
+        },
+        {
+          "text": "Objective : TO CREATE A SIMPLE UNIVERSITY T-SHIRT FOR DAILY WEAR AND PROMOTE THE PRODUCT ( Personal Work )\n\nDate :  August 31, 2024\n\nRole and Responsibility : Head Designer and Public Relation\n\nTechnique :  Adobe Illustrator , Canva",
+          "y": 1004
+        },
+        {
+          "image": 66,
+          "y": 1549
+        },
+        {
+          "image": 90,
+          "y": 3664
+        },
+        {
+          "image": 85,
+          "y": 5822
+        },
+        {
+          "image": 58,
+          "y": 5822
+        },
+        {
+          "image": 26,
+          "y": 6288
+        },
+        {
+          "image": 69,
+          "y": 6809
+        },
+        {
+          "image": 45,
+          "y": 6810
+        },
+        {
+          "image": 25,
+          "y": 7309
+        },
+        {
+          "text": "PHOTOGRAPHERS -SKAI AND LOUIS\nRETOUCHED AND EDITED BY ME",
+          "y": 7803
+        }
+      ]
+    },
+    "mind-over-matter": {
+      "name": "MIND OVER MATTER",
+      "rows": [
+        {
+          "text": "MIND OVER MATTER",
+          "y": 584
+        },
+        {
+          "text": "COLOR",
+          "y": 745
+        },
+        {
+          "text": "POSTER",
+          "y": 747
+        },
+        {
+          "text": "GRAPHIC DESIGN",
+          "y": 747
+        },
+        {
+          "text": "Objective : to think outside of the box and push my boundaries when it comes to color and textures. Date :  January 21 , 2024 Technique :  Adobe Illustrator , Adobe Photoshop Dimension : A2 Specification : Experiment with Typography and Textures",
+          "y": 953
+        },
+        {
+          "text": "( Personal Work )",
+          "y": 995
+        },
+        {
+          "image": 118,
+          "y": 1684
+        },
+        {
+          "text": "POSTER 1",
+          "y": 3586
+        },
+        {
+          "image": 92,
+          "y": 3698
+        },
+        {
+          "text": "POSTER 2",
+          "y": 5589
+        },
+        {
+          "text": "\"Mind over matter Does it matter to any of us? Don't change the subject I'm heavy on your love\nI missed that train\nNew York City, it rains\"\n\nMind Over Matter is an anti design poster I created to think outside of the box and push my boundaries when it comes to color and textures.\nLong story short: I pulled all nighter to create my personal art.",
+          "y": 5697
+        },
+        {
+          "image": 44,
+          "y": 6429
+        },
+        {
+          "image": 55,
+          "y": 6429
+        },
+        {
+          "image": 70,
+          "y": 6931
+        },
+        {
+          "image": 18,
+          "y": 7316
+        },
+        {
+          "text": "ELEMENTS I CREATED TO BE IN THE POSTER",
+          "y": 8244
+        }
+      ]
+    },
+    "coder-school": {
+      "name": "Coder school",
+      "rows": [
+        {
+          "text": "THE CODER SCHOOL",
+          "y": 555
+        },
+        {
+          "text": "LOGO",
+          "y": 739
+        },
+        {
+          "text": "BRANDING",
+          "y": 741
+        },
+        {
+          "text": "GRAPHIC DESIGN",
+          "y": 741
+        },
+        {
+          "text": "Objective : BRAND IDENTITY DESIGN PRACTICE\n ( Personal Work + School Assignment )\n\nDate : January 29 , 2024\n\nTechnique :  Adobe Illustrator , Adobe Photoshop",
+          "y": 995
+        },
+        {
+          "image": 62,
+          "crop": [
+            0.99322,
+            0.18715,
+            0,
+            0.00005,
+            3.74425
+          ],
+          "y": 1436
+        },
+        {
+          "image": 62,
+          "crop": [
+            0.99322,
+            0.47817,
+            0,
+            0.4653,
+            1.46547
+          ],
+          "y": 1807
+        },
+        {
+          "text": "LOGO CREATION",
+          "y": 3053
+        },
+        {
+          "image": 27,
+          "y": 3211
+        },
+        {
+          "text": "VISUAL BRANDING",
+          "y": 5448
+        },
+        {
+          "image": 16,
+          "y": 5682
+        },
+        {
+          "image": 1,
+          "y": 7810
+        },
+        {
+          "text": "SKETCHES AND DEVELOPMENT",
+          "y": 8851
+        },
+        {
+          "image": 101,
+          "y": 8905
+        },
+        {
+          "image": 65,
+          "y": 8941
+        }
+      ]
+    },
+    "logo-motion": {
+      "name": "LOGO MOTION",
+      "rows": [
+        {
+          "text": "LOGO MOTION",
+          "y": 555
+        },
+        {
+          "text": "MOTION",
+          "y": 740
+        },
+        {
+          "text": "LOGO",
+          "y": 741
+        },
+        {
+          "text": "GRAPHIC DESIGN",
+          "y": 741
+        },
+        {
+          "text": "OBJECTIVE : To Demonstrate an attention grabbing logo motion which makes a strong first impression,and  is the foundation of your brand identity.\n\nIn this assignment, we have been tasked to create an animation video (aka. logo motion) of the three departments that our Communication Arts faculty comprises of:\n\n1) Creative Commercial Communication (CCC)\n\n2) Creative Communication Design (CCD)\n\n3) Imagineer Media Entrepreneurship (IME)\n\nDate : July 19 , 2023\n\nTechnique :  Adobe Aftereffects , Adobe Premier Pro",
+          "y": 983
+        },
+        {
+          "text": "CLICK THE LINK BELOW EACH LOGO TO CHECK OUT THE LOGO MOTION",
+          "y": 2132
+        },
+        {
+          "image": 37,
+          "y": 2216
+        },
+        {
+          "text": "https://drive.google.com/file/d/10AOMI9KCkQIUA--S0UgAuBJoefUiuNeC/view?usp=sharing",
+          "y": 2967
+        },
+        {
+          "image": 93,
+          "y": 3187
+        },
+        {
+          "text": "https://drive.google.com/file/d/1Ayf4V_4egVUmZSyhcFj0xzC8fLVuGI2P/view?usp=drive_link",
+          "y": 3922
+        },
+        {
+          "image": 134,
+          "y": 4043
+        },
+        {
+          "text": "https://drive.google.com/file/d/1iLlmOz6oM6uwkmbhIqH4GNvZ6fbAAF6I/view?usp=drive_link",
+          "y": 4929
+        }
+      ]
+    },
+    "opening-and-closing-credit": {
+      "name": "Opening and closing credit",
+      "rows": [
+        {
+          "text": "MOVIE OPENING SEQUENCES \n& ENDING CREDITS",
+          "y": 434
+        },
+        {
+          "text": "MOTION",
+          "y": 740
+        },
+        {
+          "text": "MOVIE",
+          "y": 741
+        },
+        {
+          "text": "GRAPHIC DESIGN",
+          "y": 741
+        },
+        {
+          "text": "OBJECTIVE : To create Opening title sequence around 20-30 seconds and End credit sequence around 20-30 seconds by using Adobe after Effects\n\nI chose Fight Club because I really like the story and would love to play with the split personality of the characters. I also had the chance to play with textures and different features of the program.\n\nDate : August 23 , 2023\n\nTechnique :  Adobe Aftereffects , Adobe Premier Pro",
+          "y": 983
+        },
+        {
+          "text": "OPENING SEQUENCES",
+          "y": 1917
+        },
+        {
+          "image": 38,
+          "y": 2001
+        },
+        {
+          "text": "https://drive.google.com/file/d/1Liy5kB5jTglGOJBcXyLv1cnQ4H6iJLhJ/view?usp=drive_link",
+          "y": 2806
+        },
+        {
+          "text": "CLOSING CREDIT",
+          "y": 3193
+        },
+        {
+          "image": 23,
+          "y": 3259
+        },
+        {
+          "text": "https://drive.google.com/file/d/1GRvPT7X_IJbT6CkxysW1cERS9OwNt5dJ/view?usp=drive_link",
+          "y": 4278
+        }
+      ]
+    },
+    "illustration-on-packaging": {
+      "name": "ILLUSTRATION ON PACKAGING",
+      "rows": [
+        {
+          "text": "ILLUSTRATION ON PACKAGING",
+          "y": 537
+        },
+        {
+          "text": "PACKAGING",
+          "y": 739
+        },
+        {
+          "text": "ILLUSTRATION",
+          "y": 741
+        },
+        {
+          "text": "GRAPHIC DESIGN",
+          "y": 741
+        },
+        {
+          "text": "Objective : To represent a form that retains strong references to the real world and To offer personalized touch, elegance and custom feel that can differentiate a product\n\nDate :  January 9 , 2023\n\nTechnique : Adobe Illustrator , Adobe Photoshop\n\nSpecification :  ONLY 3 COLORS ALLOWED: black, white, and color of choice color opacity may be adjusted (*Transparency window in Ai)\n• Bottle color and bottle cap can change (*one of the 3 colors)\n• February Holiday Theme: Chinese New Year",
+          "y": 974
+        },
+        {
+          "image": 48,
+          "y": 2040
+        },
+        {
+          "text": "FINAL PACKAGING",
+          "y": 2956
+        },
+        {
+          "image": 48,
+          "crop": [
+            0.45335,
+            1,
+            0.54665,
+            0,
+            0.78086
+          ],
+          "y": 3120
+        },
+        {
+          "image": 48,
+          "crop": [
+            0.60479,
+            0.99952,
+            0,
+            0.00024,
+            1.02571
+          ],
+          "y": 5135
+        },
+        {
+          "text": "DETAILS",
+          "y": 6608
+        },
+        {
+          "image": 96,
+          "y": 6752
+        },
+        {
+          "image": 87,
+          "crop": [
+            0.92762,
+            0.97822,
+            0.04009,
+            0.02178,
+            1.54574
+          ],
+          "y": 7629
+        },
+        {
+          "image": 52,
+          "y": 8591
+        },
+        {
+          "text": "CONCEPT DEVELOPMENT",
+          "y": 9535
+        }
+      ]
+    },
+    "editorial-publication-illustration": {
+      "name": "Editorial Publication Illustration",
+      "rows": [
+        {
+          "text": "EDITORIAL PUBLICATION\nILLUSTRATION",
+          "y": 489
+        },
+        {
+          "text": "PUBLICATION",
+          "y": 739
+        },
+        {
+          "text": "ILLUSTRATION",
+          "y": 741
+        },
+        {
+          "text": "GRAPHIC DESIGN",
+          "y": 741
+        },
+        {
+          "text": "Objective : To create an engaging image that both supports and explains the accompanying text and illuminate the idea and overall mood\n\n\nDate :  January 30 , 2023\n\nTechnique : Procreate , Oil Pastels - Impressionist Landscape\n\nSpecification :  • Illustration Style = loose, expressive, strokes, openness\n• Create creative and original imagery to the text that expresses the idea and overall mood\n• Understand the overall structure of the double page spread = create sequence of illustrations and unity of the narrative",
+          "y": 955
+        },
+        {
+          "image": 32,
+          "crop": [
+            0.99724,
+            0.9996,
+            0,
+            0.0002,
+            1.42266
+          ],
+          "y": 2037
+        },
+        {
+          "image": 76,
+          "y": 3116
+        },
+        {
+          "image": 120,
+          "y": 3220
+        },
+        {
+          "text": "FINAL ILLUSTRATIONS",
+          "y": 4192
+        },
+        {
+          "image": 34,
+          "y": 4520
+        },
+        {
+          "image": 67,
+          "y": 5441
+        },
+        {
+          "text": "FINAL MOCK UPS",
+          "y": 6475
+        },
+        {
+          "image": 77,
+          "y": 6880
+        },
+        {
+          "text": "IDEA SKETCHING",
+          "y": 8336
+        }
+      ]
+    },
+    "color-usage-illustartion": {
+      "name": "COLOR USAGE ILLUSTARTION",
+      "rows": [
+        {
+          "text": "COLOR USAGE ILLUSTARTION",
+          "y": 485
+        },
+        {
+          "text": "COLOR",
+          "y": 740
+        },
+        {
+          "text": "MUSEUM",
+          "y": 741
+        },
+        {
+          "text": "GRAPHIC DESIGN",
+          "y": 741
+        },
+        {
+          "text": "Objective : • To study and understand how color and value are formed and the relationships between different colors and various values\n• To explore the practical and aesthetic factors influencing color usage in various applied design discipline\n\n\nDate :  August 15 , 2022\n\nTechnique : Adobe Illustrator , CMYK\n\nSpecification : Color Usage by using graphic illustration of Frank Gehry, Guggenheim Museum Bilbao, 1997",
+          "y": 915
+        },
+        {
+          "image": 94,
+          "crop": [
+            0.99979,
+            0.96696,
+            0.00011,
+            0.03304,
+            0.72084
+          ],
+          "y": 1873
+        },
+        {
+          "image": 5,
+          "y": 4691
+        },
+        {
+          "text": "Monochromatic",
+          "y": 4761
+        },
+        {
+          "image": 35,
+          "y": 5490
+        },
+        {
+          "text": "Complementary",
+          "y": 5528
+        },
+        {
+          "image": 124,
+          "y": 6294
+        },
+        {
+          "text": "Triad",
+          "y": 6364
+        },
+        {
+          "image": 95,
+          "y": 7149
+        },
+        {
+          "text": "Split-Complementary",
+          "y": 7149
+        },
+        {
+          "text": "Analogous",
+          "y": 7998
+        },
+        {
+          "image": 0,
+          "y": 8105
+        },
+        {
+          "text": "Double-Complementary",
+          "y": 9004
+        }
+      ]
+    },
+    "let-me-let-you-go": {
+      "name": "LET ME LET YOU GO",
+      "rows": [
+        {
+          "text": "LET ME LET YOU GO",
+          "y": 485
+        },
+        {
+          "text": "VIDEOGRAPHY",
+          "y": 740
+        },
+        {
+          "text": "MUSIC VIDEO",
+          "y": 741
+        },
+        {
+          "text": "PHOTOGRAPHY",
+          "y": 741
+        },
+        {
+          "text": "Objective : to promote the song, or to convey a message inspired by the song.\n\n\nDate : January 13 , 2024\n\nRole - Co-Producer ( Supports the producer in coordination, budget tracking, schedule planning  and logistical tasks.)",
+          "y": 950
+        },
+        {
+          "image": 39,
+          "y": 1589
+        },
+        {
+          "text": "https://youtu.be/snPx-kHnmQk?feature=shared",
+          "y": 2243
+        },
+        {
+          "image": 143,
+          "y": 2450
+        },
+        {
+          "text": "https://youtu.be/RUUp0uccJ0s?feature=shared",
+          "y": 3160
+        },
+        {
+          "image": 130,
+          "crop": [
+            0.95946,
+            1,
+            0.04031,
+            0,
+            1.15567
+          ],
+          "y": 3343
+        },
+        {
+          "text": "https://docs.google.com/document/d/1jeCrDZwS4KqYCCeNAM6Zauo38urcrX_S0uxXIQPozt0/edit?usp=sharing",
+          "y": 4486
+        }
+      ]
+    },
+    "au-camp": {
+      "name": "AU CAMP",
+      "rows": [
+        {
+          "text": "AU CAMP \nEVENT PHOTOGRAPHY",
+          "y": 485
+        },
+        {
+          "text": "EVENT",
+          "y": 740
+        },
+        {
+          "text": "AU CAMP",
+          "y": 741
+        },
+        {
+          "text": "PHOTOGRAPHY",
+          "y": 741
+        },
+        {
+          "text": "Objective : to capture the essence the spirit and energy of AU camp and the memories it holds through the photos\n\n\nDate : June 6 , 2023\n\nRole -Photographer",
+          "y": 933
+        },
+        {
+          "image": 43,
+          "y": 1596
+        },
+        {
+          "image": 80,
+          "y": 2328
+        },
+        {
+          "image": 116,
+          "y": 3070
+        },
+        {
+          "image": 31,
+          "y": 3808
+        },
+        {
+          "image": 119,
+          "y": 4545
+        },
+        {
+          "image": 71,
+          "y": 5286
+        },
+        {
+          "image": 140,
+          "y": 6040
+        },
+        {
+          "image": 57,
+          "y": 6797
+        },
+        {
+          "image": 136,
+          "y": 7548
+        },
+        {
+          "image": 53,
+          "y": 8305
+        },
+        {
+          "text": "FINAL RESULT",
+          "y": 8888
+        },
+        {
+          "image": 123,
+          "y": 8995
+        },
+        {
+          "text": "MEMORY",
+          "y": 9804
+        }
+      ]
+    }
+  },
+  "media": [
+    [
+      "004dc4fc3dfb879b2305c4a9188ace9404fa2701.webp",
+      1161,
+      816
+    ],
+    [
+      "03f970ad06187d89cd9173e71d4a841dbaf6a54e.webp",
+      2600,
+      1381
+    ],
+    [
+      "04ab64a1a75dc93d3c896c4ab93c0173ac0bd28e.webp",
+      742,
+      1050
+    ],
+    [
+      "05fd5a6257c97bfca91c317776a999fea7d23830.webp",
+      936,
+      1386
+    ],
+    [
+      "0647dfa06b7a68ccd737244f567af93994921011.webp",
+      1726,
+      2600
+    ],
+    [
+      "06a9f6415e2d01c5fdfe77da26fb41d5651aaf7a.webp",
+      1206,
+      852
+    ],
+    [
+      "06bdb03c18b13424c83c0d2ebfb445c95ea99570.webp",
+      1838,
+      2600
+    ],
+    [
+      "07aef6de07e31d11310352b446d5b4db897a8f3f.webp",
+      1060,
+      1720
+    ],
+    [
+      "0987361124887a928719f9ec4db93e375f06f0b3.webp",
+      2600,
+      2600
+    ],
+    [
+      "0a2188b8c29eb32bfecd70a43d179d8ed45794a1.webp",
+      1967,
+      1967
+    ],
+    [
+      "0b31d056c0b3d9dd3a8a943bf9e8fd833e428427.webp",
+      898,
+      1197
+    ],
+    [
+      "0b5e29ce89df54bb0fbef45669265c607d8257ed.webp",
+      1670,
+      1114
+    ],
+    [
+      "0df57895803a5cc4b1afe5eaef5e945fed748cc6.webp",
+      1851,
+      2600
+    ],
+    [
+      "15bcbe77cfea25e21bf8165df8d93e1dcc60a7ca.webp",
+      664,
+      1437
+    ],
+    [
+      "1699bbb5ad895b42c9dfc796b6fe7b748e2fbb45.webp",
+      1839,
+      759
+    ],
+    [
+      "1a306272c410dcd29ceb3fdadf7cbaf7c29b8936.webp",
+      1734,
+      2600
+    ],
+    [
+      "1fb7eebd4180e7c09839b87ce63dfb476205ceda.webp",
+      1832,
+      2600
+    ],
+    [
+      "203345be9ef8b0a41e7af8bb5e81b9cf7d77b53e.webp",
+      821,
+      1095
+    ],
+    [
+      "20abe3f5e2f2f65c4378badb2eb6229da9492c51.webp",
+      493,
+      724
+    ],
+    [
+      "225c6af15f010ba8689764bb6143844326d4a8dd.webp",
+      1836,
+      2600
+    ],
+    [
+      "22eeacc693df701368fe42e82d5b3f1c45c981c3.webp",
+      1355,
+      1806
+    ],
+    [
+      "233d399806db4b13e91d3cf5344b66616cf87c44.webp",
+      1838,
+      2600
+    ],
+    [
+      "24d7da9098fbdb552ac5215dffcf6df8c2b59fc1.webp",
+      1312,
+      730
+    ],
+    [
+      "24e1531c0e55d7c039e103946569bd776eb35c0b.webp",
+      1787,
+      985
+    ],
+    [
+      "276a37e32a22c424e5cfff1d93552c6ef5125a95.webp",
+      1418,
+      2086
+    ],
+    [
+      "2787d5c61e6fa8e614ad6f898e2822faed22e08f.webp",
+      971,
+      971
+    ],
+    [
+      "27c32e3a9dd98f4d04254e963fc46a63fd4a403a.webp",
+      960,
+      960
+    ],
+    [
+      "28f6e6bb007025c0b6093e185b68361c73053594.webp",
+      1846,
+      2600
+    ],
+    [
+      "29037c51b479a90d7bea736a1820c4f85f7e6417.webp",
+      1353,
+      902
+    ],
+    [
+      "297c2530d0ec74777c5597fb92b031a9e7b80b51.webp",
+      1756,
+      475
+    ],
+    [
+      "2995d0074ccb9f3ff660fbde17e510c352e8adbe.webp",
+      564,
+      714
+    ],
+    [
+      "2a38572b02a2296093f2d56cf39a60f9b7dedde9.webp",
+      1301,
+      869
+    ],
+    [
+      "2b06d6648980677bfb9abff9c70aef26627e9b26.webp",
+      1282,
+      899
+    ],
+    [
+      "2f305c483ad67df74cb6e037f57cda2e162a36d4.webp",
+      1777,
+      1777
+    ],
+    [
+      "3109b2646829178bbf4a3462cdf1f29901c8a99d.webp",
+      1377,
+      883
+    ],
+    [
+      "3631f13a1ea5adeed5301e5f1e427b14cb304fe7.webp",
+      1117,
+      797
+    ],
+    [
+      "375087054ab9ddaf7c81e0039253ea135800c09f.webp",
+      1242,
+      830
+    ],
+    [
+      "38dc674f8a1d020fe0d112095ec81fad1f878156.webp",
+      1704,
+      946
+    ],
+    [
+      "3e376a599ce0781a8cdfd49aa42466fb1740268c.webp",
+      1745,
+      781
+    ],
+    [
+      "402946f0f380f2c5fcd7b86dd9760cd43fea73e8.webp",
+      1920,
+      1028
+    ],
+    [
+      "42893d74a39ae38cb4391ef5999fa8ad912523b1.webp",
+      616,
+      1095
+    ],
+    [
+      "47183e2bc133d99053f6230a045df0b61047dcdd.webp",
+      2600,
+      2600
+    ],
+    [
+      "4781868212d4023d7df2ac46494ddd1cb0d4f0bc.webp",
+      742,
+      1113
+    ],
+    [
+      "483d30faa110c055490f11f4899023a0e0a6ed6f.webp",
+      1616,
+      1080
+    ],
+    [
+      "49dba6b56bd17fce3fc9e7fcec3a8aa06f2cdd0b.webp",
+      1127,
+      1502
+    ],
+    [
+      "4afdc1ac880c59f67ee0981fba1c27e60868a163.webp",
+      971,
+      971
+    ],
+    [
+      "4e5f4506cffe38ed9a16346503fc45f04d7f5aa2.webp",
+      1659,
+      2260
+    ],
+    [
+      "4e9ae1a74050617f7ddc76d303716e99016c5298.webp",
+      871,
+      400
+    ],
+    [
+      "4ee333aae212a27b60e2341d26a9865a31b68bb4.webp",
+      1061,
+      626
+    ],
+    [
+      "50f954637b702f3c3890bd013c3330ba1c6ef60c.webp",
+      1880,
+      1040
+    ],
+    [
+      "55a1e263922f515d9ed12e971155f8b9ffbd4b60.webp",
+      613,
+      501
+    ],
+    [
+      "57c4c8316b56fcc15a151023bb0c37f3eb87e5c1.webp",
+      1479,
+      1109
+    ],
+    [
+      "5b08b8f4bcebd68295e4c53283671ed25375a3a6.webp",
+      902,
+      539
+    ],
+    [
+      "5b42eaa918381e1ee689595824529bbf5e74bad3.webp",
+      1616,
+      872
+    ],
+    [
+      "5ca8e56ac8155b359549fd046ab0278ee8494574.webp",
+      1733,
+      1300
+    ],
+    [
+      "5e92b54d05edb40b6f545d63cc9b41b1e7672feb.webp",
+      1754,
+      1754
+    ],
+    [
+      "601167027857afa36cd8b91d067c0c8f221d77d9.webp",
+      622,
+      1105
+    ],
+    [
+      "609d21f0632e725bf83ea44ccf5a7e7315b95f94.webp",
+      1616,
+      1080
+    ],
+    [
+      "60efb227d542502776ee22e4850e7c6f58e1eb21.webp",
+      960,
+      960
+    ],
+    [
+      "6825a028964a1e13a262a21a079f625c2a3f184e.webp",
+      1571,
+      1050
+    ],
+    [
+      "69e4d2db2b8c2c926b24739b9c7a7f8e23e27c37.webp",
+      831,
+      1246
+    ],
+    [
+      "6c03fbcf2304ed6373341c98b1126bb481871de4.webp",
+      1121,
+      1401
+    ],
+    [
+      "6cda67ae0b077756077dc778dee31c2e917ede15.webp",
+      1834,
+      2600
+    ],
+    [
+      "6edeab4bd3744b3b3ee1e4a66d3a691b361379ed.webp",
+      1853,
+      1853
+    ],
+    [
+      "6fb37409fb09fe9197754f18fbf26421c139f363.webp",
+      616,
+      345
+    ],
+    [
+      "71a18543d71e0c08d34d0d2b24c12c3b0122da17.webp",
+      609,
+      850
+    ],
+    [
+      "72c37d2f46397ed0f912a3c57f03ec0e332890a1.webp",
+      1838,
+      2600
+    ],
+    [
+      "73a5209d4bbb7544500d73848fbb909771fe6a17.webp",
+      1255,
+      875
+    ],
+    [
+      "7434cd32d61347742a5d6f915dd86dae8c96fe56.webp",
+      1649,
+      2342
+    ],
+    [
+      "74a3d1b34d2961cefabc5a6c805c4023c0e1ad00.webp",
+      1080,
+      1080
+    ],
+    [
+      "757f690d3ccd3f994c2cf2cecb3cc67bd161cfc0.webp",
+      1800,
+      1800
+    ],
+    [
+      "77a0752fda845b7c19d70542d0b4ce48a46b31e4.webp",
+      1256,
+      839
+    ],
+    [
+      "7987ede992134ed763ee04f944e45f9b22670523.webp",
+      1032,
+      688
+    ],
+    [
+      "7af1d3c772cc341c5c00b117fd883b8cf0af6169.webp",
+      697,
+      501
+    ],
+    [
+      "7c137ae679fad1e6683316b44706f74a5d111f1b.webp",
+      532,
+      745
+    ],
+    [
+      "7cd41d10b15023e4c355097596ab6ab9b7f3c27f.webp",
+      1777,
+      1777
+    ],
+    [
+      "7e5c3a3dfb4a1634e0915d76eda1c75e2fd1f186.webp",
+      1280,
+      907
+    ],
+    [
+      "803a5a76f213ee37d97f85e5b286d07f5ab80e67.webp",
+      650,
+      915
+    ],
+    [
+      "8133ff0527d0e848e3ee25c4f973674a1bcf6073.webp",
+      2600,
+      1558
+    ],
+    [
+      "8178a2e01cb6c429a4df41332a04dd592ed27936.webp",
+      1706,
+      803
+    ],
+    [
+      "83b4e20720e1d9921a25e881c1782630ddfef344.webp",
+      1038,
+      694
+    ],
+    [
+      "85918e6800deff180567acfd691f660ed43053af.webp",
+      588,
+      852
+    ],
+    [
+      "85eb0faf4f562df57c7066ba5e5da10398b87b5c.webp",
+      1892,
+      2600
+    ],
+    [
+      "8615ac91a30baafe7c5b666d58b45bc4838dfc55.webp",
+      1088,
+      1088
+    ],
+    [
+      "8ad6eeb75f9c60931793dd740148f1d9fdb8c105.webp",
+      1038,
+      694
+    ],
+    [
+      "8b97e5db8d57871093589efb6ef6dcecf3ebd902.webp",
+      1080,
+      1080
+    ],
+    [
+      "90475c9a829454c9178ddc80965ac8dbd8f76e80.webp",
+      1422,
+      2260
+    ],
+    [
+      "937d3ab0dc43c4f276a820c344fac972bced16c2.webp",
+      898,
+      551
+    ],
+    [
+      "982449a39f7005725218834f1d4aaced319efa32.webp",
+      1838,
+      2600
+    ],
+    [
+      "a1608dae0699c779759f124f461eba50b3a6b040.webp",
+      1038,
+      1578
+    ],
+    [
+      "a1e2b45b1b0f4670f2b24fafa3cd16ba69deab1b.webp",
+      1838,
+      2600
+    ],
+    [
+      "a23b2bb873b9112864df8920295460fd8f60280a.webp",
+      807,
+      1076
+    ],
+    [
+      "a49764cd89f14ceddc46974dff5803d01f6227fd.webp",
+      1851,
+      2600
+    ],
+    [
+      "a5d534929d036394a1782408b6c293696d0b702e.webp",
+      1625,
+      858
+    ],
+    [
+      "a65315d9867a2837eb5d64ef832775125c27e40b.webp",
+      649,
+      931
+    ],
+    [
+      "a65de50dc69a6c7899cc879559edb208ade619e8.webp",
+      1236,
+      873
+    ],
+    [
+      "a67ace72a2b6f2d74cfe7c048b51c0f3ee102739.webp",
+      1437,
+      826
+    ],
+    [
+      "a7d116958f7fa672c9a510b92ac3421fe80ab404.webp",
+      440,
+      625
+    ],
+    [
+      "a8ed6d380dbacafe3c5ffc040e0340c2c2959fb6.webp",
+      716,
+      914
+    ],
+    [
+      "abc63fe1884bc9febf81afa85044df594e000279.webp",
+      2399,
+      1600
+    ],
+    [
+      "ad04be4f3235be658ce8706511366cfddb4c84e2.webp",
+      343,
+      366
+    ],
+    [
+      "ad25f8f4adb3b92ca99c26888b163a6065f9c413.webp",
+      754,
+      737
+    ],
+    [
+      "adcd703a6bb2ea6b438b9f33819dcfa3b5cc02f5.webp",
+      1000,
+      1481
+    ],
+    [
+      "af0c092e13100ef9e33e20c3d3e065a101785771.webp",
+      1950,
+      2600
+    ],
+    [
+      "b0124fed4c0fdea1098b53d3a3c2e27c4a063c61.webp",
+      1019,
+      1359
+    ],
+    [
+      "b3516b753d817cf21b3eea42424fbf063c3d0d26.webp",
+      679,
+      960
+    ],
+    [
+      "b6205ca6bb2dad7570d5873bf00da65a709fd9c3.webp",
+      266,
+      267
+    ],
+    [
+      "be1a604824b4d48279fa85a4a1ccf89c10f07716.webp",
+      821,
+      1027
+    ],
+    [
+      "beeef06cb4b2628c30c2b3e3410bf92279e973de.webp",
+      1365,
+      1365
+    ],
+    [
+      "c002b2d6b5cce3db6c6e59b0388b470a0023227c.webp",
+      691,
+      927
+    ],
+    [
+      "c493626b7462da51f1ee8b356a29d5d6bab432fa.webp",
+      1019,
+      1524
+    ],
+    [
+      "c4e748c1f52355626f08ce47a8cc27daf482e03f.webp",
+      1084,
+      1458
+    ],
+    [
+      "c4eb2752fcd5048a714ef9597d7d60ab5ae2654b.webp",
+      1668,
+      2258
+    ],
+    [
+      "c7be76ab5e18d19bf15c7e683cad47238a1b16be.webp",
+      1838,
+      2600
+    ],
+    [
+      "d45fd3c636e774604345aee02bb8a2b497703e64.webp",
+      2600,
+      1888
+    ],
+    [
+      "d52f133ce4a63b48ec592d3bd82be03741da91f5.webp",
+      2600,
+      2166
+    ],
+    [
+      "d9b2c4864be369b8ff7f9b205987fb89758d4274.webp",
+      1616,
+      1080
+    ],
+    [
+      "da6e36faf61dee9743d61535c66145ba22bf4090.webp",
+      1479,
+      1109
+    ],
+    [
+      "dba43825bd0ebae377a1e55496d598e3452e9213.webp",
+      1851,
+      2600
+    ],
+    [
+      "dc61d7f3d6c9edbc4b1e25f4d0bce9bcc2cf1280.webp",
+      1386,
+      926
+    ],
+    [
+      "dcbafa16a810b8b05877bbf862ff101394705aa1.webp",
+      1083,
+      757
+    ],
+    [
+      "dd3538da677186924bbb931a1bb47f850909726a.webp",
+      1310,
+      736
+    ],
+    [
+      "e1136f9754fee2b01423c3f7cc64b826d6e76ebb.webp",
+      1263,
+      1260
+    ],
+    [
+      "e498c4279a25a655912c72c820fb299bace41537.webp",
+      1568,
+      1046
+    ],
+    [
+      "e53bfe7990056d6405408aa05d1b234ebe2b0294.webp",
+      1154,
+      816
+    ],
+    [
+      "e66aab8cf3d4d3d5695a7c2a733481c3e0c75bde.webp",
+      1080,
+      1516
+    ],
+    [
+      "e7a9241e1d424c62494e4b6e755a728d026bdc72.webp",
+      1089,
+      1540
+    ],
+    [
+      "e7faeec033035946b7b776c10912f2ed9c7736bd.webp",
+      807,
+      1076
+    ],
+    [
+      "ed022dd69e6fbf9909591f4de4010865db8da488.webp",
+      1275,
+      1911
+    ],
+    [
+      "ed0351b05c8dd00054e22e0d7d49c9e74b13cc40.webp",
+      2600,
+      2166
+    ],
+    [
+      "ed220daa3fa12854a2c5d0a9f851480dd63d2db7.webp",
+      1019,
+      846
+    ],
+    [
+      "f02bcfa56ea4db3d8d92cedc333b0a686b3a33d7.webp",
+      1430,
+      1907
+    ],
+    [
+      "f0aec1f7eb200fe9ae03c558dc27adf9a39ed993.webp",
+      1619,
+      2159
+    ],
+    [
+      "f3889301b0a77864243dfbdea87c2093b68cca2d.webp",
+      2600,
+      1829
+    ],
+    [
+      "f3f2cb7843bd98b84a1578c3c954b5ad396d9e6a.webp",
+      1753,
+      927
+    ],
+    [
+      "f420a132353f73648bbbbf94e5b5c2afbaafaae1.webp",
+      960,
+      648
+    ],
+    [
+      "f46b67639bd3e5ccbd2e5c5c1f5977f9a76beb07.webp",
+      1616,
+      1080
+    ],
+    [
+      "f4915afc90317fe1a1a8ade00638b435ccaf15db.webp",
+      1355,
+      742
+    ],
+    [
+      "f602cc525de627d15a30a24e6a93572e2221311a.webp",
+      2409,
+      1607
+    ],
+    [
+      "f7c933a0774bff2f5fbadd4cd47b701750b6e767.webp",
+      2600,
+      908
+    ],
+    [
+      "fa33bcaedd4fa9ae6d6ecf4dc1eaae1e3705b494.webp",
+      1290,
+      862
+    ],
+    [
+      "fd32c9b418caa4033456cb53868380735e95d727.webp",
+      678,
+      960
+    ],
+    [
+      "fdaa45ebaa30227b8a85dbe21d2b24deaa38f572.webp",
+      655,
+      332
+    ],
+    [
+      "fe4529e6722cd6ffa97661ebb6407acc08d5671d.webp",
+      1665,
+      913
+    ],
+    [
+      "fe936f952017d7c4a06a05ac113eb6f90ab94fb2.webp",
+      960,
+      640
+    ],
+    [
+      "ff388eb08516fafda359fc75099dc059ec09ac2d.webp",
+      807,
+      1076
+    ]
+  ],
+  "copy": {
+    "4:35": "HELLO THERE . I AM ",
+    "4:43": "A GRAPHIC DESIGNER",
+    "4:44": "& MULTI MEDIA ARTIST",
+    "6:101": "YOU NEED AN ARTIST",
+    "6:63": "YOU NEED A DESIGNER",
+    "221:117": "MEMORIES LANE IN CCD",
+    "71:99": "PALAE THWE | GRAPHIC DESIGN ",
+    "71:102": "I am a Bangkok based Burmese Graphic Designer.I specialize in branding, album designs, poster designs, and packaging designs.\nI also have passion in children illustration and concert / event photography . I am always eager to explore new design techniques, skills, and styles.",
+    "71:31": "HAND CRAFTED , MIXED MEDIA , TRADITIONAL",
+    "71:32": "MIXED MEDIA PROJECTS ",
+    "71:34": "LET’S START A  PROJECT TOGETHER",
+    "221:87": "Does your creative project require traditional mix-media works?",
+    "221:88": "CHECK OUT MY PREVIOUS WORK TO SEE IF I HAVE THE ONE YOU ARE LOOKING FOR",
+    "221:89": "CHECK OUT MY WORKS",
+    "61:64": "I enjoy working with dedicated creatives from\rbusinesses that make the world beautiful.",
+    "104:121": "We can do so much together. Let's talk.",
+    "101:120": "If you want my email : \r\nIf you want  hear my voice : +66 972365713\r\nIf you want to be influenced: @erinnjxc\nIf you want to meet me in real life : I will be at one of Assumption University Cafes",
+    "58:62": "PALAETHWE119@GMAIL.COM",
+    "20:11": " GRAPHIC DESIGNER , WEB-DESIGNER , BRAND DESIGNER ",
+    "30:2": "IMPACTFUL BRANDING AND ",
+    "30:4": "HIGH-END GRAPHIC DESIGN .",
+    "30:6": "LET’S START A  PROJECT TOGETHER",
+    "92:99": "You need a brand design .\nYou need a high-quality brand design .",
+    "221:78": "This word will make the difference between a simple LOGO DESIGN and having a strong brand identity.",
+    "221:80": "CHECK OUT MY WORKS"
+  }
+}
