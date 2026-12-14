@@ -23,14 +23,7 @@ jobs:
           node-version: 22
       - run: corepack enable
       - run: pnpm install --frozen-lockfile
-      - run: pnpm exec next build
-      - name: Record successful compilation
-        run: echo "Next.js production build completed for $GITHUB_SHA" > build-status.txt
-      - uses: actions/upload-artifact@v4
-        with:
-          name: production-compiled
-          path: next-portfolio/build-status.txt
-          retention-days: 3
+      - run: pnpm build
       - name: Smoke test production pages, redirects and local images
         run: |
           pnpm start --hostname 127.0.0.1 --port 3100 &
@@ -51,31 +44,11 @@ jobs:
             assert.equal(legacy.status,308,key)
             assert.equal(new URL(legacy.headers.get('location'),base).pathname,path)
           }
-          assert.equal((await fetch(base+'/not-a-project')).status,404)
-          NODE
-      - uses: actions/upload-artifact@v4
-        with:
-          name: verified-all-29-pages-and-redirects
-          path: next-portfolio/build-status.txt
-          retention-days: 3
-      - name: Verify artwork and route manifests
-        run: node scripts/check.mjs --built
-      - name: Check artwork URLs
-        run: |
-          pnpm start --hostname 127.0.0.1 --port 3101 &
-          server=$!
-          trap 'kill "$server" 2>/dev/null || true' EXIT
-          curl -fsS --retry 20 --retry-connrefused --retry-delay 1 http://127.0.0.1:3101/ -o /dev/null
-          node --input-type=module <<'NODE'
-          import assert from 'node:assert/strict'
-          import {readFileSync} from 'node:fs'
-          const {media}=JSON.parse(readFileSync('lib/content.json','utf8'))
-          const base='http://127.0.0.1:3101'
           for(const [name] of media){
             const r=await fetch(base+'/art/'+name,{method:'HEAD'})
             assert.equal(r.status,200,name)
             assert.equal(r.headers.get('content-type'),'image/webp')
           }
           assert.equal((await fetch(base+'/not-a-project')).status,404)
-          console.log('29 pages, 29 redirects, 146 artwork URLs and 404 verified')
+          console.log('29 pages, 29 redirects, 145 artwork URLs and 404 verified')
           NODE

@@ -1,6 +1,6 @@
 # Erin · Palae Thwe
 
-A Swiss-style design portfolio built with the Next.js App Router, React, TypeScript and pnpm. The project contains 29 statically generated pages, including 19 case studies and 146 locally hosted WebP originals.
+A Swiss-style design portfolio built with the Next.js App Router, React, TypeScript and pnpm. The project contains 29 statically generated pages, including 19 case studies and 145 locally hosted WebP originals.
 
 [![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https%3A%2F%2Fgithub.com%2Fpalaethwe119-prog%2Ferin-portfolio%2Ftree%2Fnextjs-portfolio%2Fnext-portfolio&project-name=erin-swiss-portfolio&repository-name=erin-swiss-portfolio)
 
@@ -42,7 +42,7 @@ The build checks image hashes before compiling. After compilation it checks the 
 Preserve the complete Swiss portfolio while making this directory independently deployable from a fresh clone with pnpm. A release must pass the following checks.
 
 1. Install from pnpm-lock.yaml without modifying it.
-2. Validate 29 page records, all 146 WebP files and the production route manifest.
+2. Validate 29 page records, all 145 WebP files and the production route manifest.
 3. Check desktop and mobile navigation, 19 projects across four filters, image controls, project links, reduced motion and the contact form.
 4. Confirm old HTML links redirect and an unknown path returns 404.
 5. Confirm the Vercel preview loads the portrait and project images before promoting it.
