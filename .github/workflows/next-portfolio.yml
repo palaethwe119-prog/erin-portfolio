@@ -1,0 +1,28 @@
+name: Next.js portfolio
+on:
+  push:
+    branches: [nextjs-portfolio]
+    paths:
+      - 'next-portfolio/**'
+      - '.github/workflows/next-portfolio.yml'
+permissions:
+  contents: read
+jobs:
+  production:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: next-portfolio
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: corepack enable
+      - run: pnpm install --frozen-lockfile
+      - run: pnpm typecheck
+      - run: pnpm build
+        if: hashFiles('next-portfolio/public/art/*.webp') != ''
